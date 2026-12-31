@@ -1,0 +1,650 @@
+﻿id,lesson,category,hanzi,pinyin,english,example_zh,example_en
+1,1,People & Family,你,nǐ,you (singular),你今天忙吗？,Are you busy today?
+2,1,Grammar & Expressions,好,hǎo,good; fine,这本书很好。,This book is good.
+3,1,Communication & Social,你好,nǐ hǎo,hello; how are you?,你好，我叫安娜。,"Hello, my name is Anna."
+4,1,Numbers & Measure Words,一,yī,one,我有一本书。,I have one book.
+5,1,Numbers & Measure Words,五,wǔ,five,我家有五口人。,There are five people in my family.
+6,1,Numbers & Measure Words,八,bā,eight,我们八点上课。,We start class at eight.
+7,1,Grammar & Expressions,大,dà,big,这个房间很大。,This room is big.
+8,1,Grammar & Expressions,不,bù,not,我不喝咖啡。,I don't drink coffee.
+9,1,Numbers & Measure Words,口,kǒu,mouth; family-member measure word,她家有三口人。,There are three people in her family.
+10,1,Clothing & Colors,白,bái,white,这件衣服是白的。,This garment is white.
+11,1,People & Family,女,nǚ,female,她是女学生。,She is a female student.
+12,1,Nature & Animals,马,mǎ,horse,他会骑马。,He can ride a horse.
+13,2,Health & Feelings,忙,máng,busy,我今天很忙。,I am busy today.
+14,2,Grammar & Expressions,吗,ma,yes/no question particle,你是老师吗？,Are you a teacher?
+15,2,Grammar & Expressions,很,hěn,very,她很高兴。,She is very happy.
+16,2,Study & Language,汉语,Hànyǔ,Chinese language,我在广州学习汉语。,I study Chinese in Guangzhou.
+17,2,Grammar & Expressions,难,nán,difficult,这个汉字有点儿难。,This Chinese character is a little difficult.
+18,2,Grammar & Expressions,太,tài,too; excessively,今天太冷了。,It is too cold today.
+19,2,People & Family,爸爸,bàba,dad,我爸爸是医生。,My dad is a doctor.
+20,2,People & Family,妈妈,māma,mum; mother,妈妈在家休息。,Mom is resting at home.
+21,2,People & Family,他,tā,he; him,他喜欢看电影。,He likes watching movies.
+22,2,People & Family,她,tā,she; her,她是我的朋友。,She is my friend.
+23,2,People & Family,男,nán,male,那个男同学是谁？,Who is that male classmate?
+24,2,People & Family,哥哥,gēge,older brother,我哥哥在北京工作。,My older brother works in Beijing.
+25,2,People & Family,弟弟,dìdi,younger brother,弟弟喜欢足球。,My younger brother likes football.
+26,2,People & Family,妹妹,mèimei,younger sister,妹妹正在看书。,My younger sister is reading.
+27,3,Study & Language,学,xué,learn; study,我每天学汉字。,I learn Chinese characters every day.
+28,3,Study & Language,英语,Yīngyǔ,English language,她会说英语。,She can speak English.
+29,3,Study & Language,阿拉伯语,Ālābóyǔ,Arabic language,我的朋友在学阿拉伯语。,My friend is studying Arabic.
+30,3,Study & Language,德语,Déyǔ,German language,他想学德语。,He wants to learn German.
+31,3,Study & Language,俄语,Éyǔ,Russian language,她在大学学俄语。,She studies Russian at university.
+32,3,Study & Language,法语,Fǎyǔ,French language,我也想学法语。,I also want to study French.
+33,3,Study & Language,韩国语,Hánguóyǔ,Korean language,老师会说韩国语。,The teacher can speak Korean.
+34,3,Study & Language,日语,Rìyǔ,Japanese language,我对日语感兴趣。,I am interested in Japanese.
+35,3,Study & Language,西班牙语,Xībānyáyǔ,Spanish language,他每天练习西班牙语。,He practices Spanish every day.
+36,3,Transport & Travel,去,qù,go,我下午去图书馆。,I am going to the library this afternoon.
+37,3,Grammar & Expressions,对,duì,right; correct,你的答案是对的。,Your answer is correct.
+38,3,Places & Directions,邮局,yóujú,post office,邮局在银行旁边。,The post office is next to the bank.
+39,3,Communication & Social,寄,jì,mail; post,我要寄一封信。,I want to mail a letter.
+40,3,Communication & Social,信,xìn,letter; mail,我收到了一封信。,I received a letter.
+41,3,Places & Directions,银行,yínháng,bank,他去银行换钱。,He goes to the bank to exchange money.
+42,3,Shopping & Money,取,qǔ,get; collect; withdraw,我去银行取钱。,I'm going to the bank to withdraw money.
+43,3,Shopping & Money,钱,qián,money,这本书多少钱？,How much does this book cost?
+44,3,Time & Dates,明天,míngtiān,tomorrow,明天我们见面吧。,Let's meet tomorrow.
+45,3,Time & Dates,天,tiān,day,我在这里住三天。,I'm staying here for three days.
+46,3,Communication & Social,见,jiàn,see; meet,我们下午见。,See you this afternoon.
+47,3,Numbers & Measure Words,六,liù,six,现在是六点。,It is six o'clock now.
+48,3,Numbers & Measure Words,七,qī,seven,我七点起床。,I get up at seven.
+49,3,Numbers & Measure Words,九,jiǔ,nine,九点见，好吗？,Shall we meet at nine?
+50,3,Places & Directions,北京,Běijīng,Beijing; capital of China,我想去北京旅游。,I want to travel to Beijing.
+51,4,Time & Dates,今天,jīntiān,today,今天是星期三。,Today is Wednesday.
+52,4,Time & Dates,昨天,zuótiān,yesterday,昨天我去了学校。,I went to school yesterday.
+53,4,Time & Dates,星期,xīngqī,week,这个星期我很忙。,I am very busy this week.
+54,4,Time & Dates,星期一,Xīngqīyī,Monday,星期一我有课。,I have class on Monday.
+55,4,Time & Dates,星期二,Xīngqī’èr,Tuesday,我们星期二见吧。,Let's meet on Tuesday.
+56,4,Time & Dates,星期三,Xīngqīsān,Wednesday,星期三我去买书。,I'll go buy books on Wednesday.
+57,4,Time & Dates,星期四,Xīngqīsì,Thursday,星期四我有考试。,I have an exam on Thursday.
+58,4,Time & Dates,星期五,Xīngqīwǔ,Friday,星期五我们去吃饭。,We'll eat out on Friday.
+59,4,Time & Dates,星期六,Xīngqīliù,Saturday,星期六我在家休息。,I rest at home on Saturday.
+60,4,Time & Dates,星期天,Xīngqītiān,Sunday,星期天她去公园。,She goes to the park on Sunday.
+61,4,Grammar & Expressions,几,jǐ,how many; several,你家有几口人？,How many people are in your family?
+62,4,Numbers & Measure Words,二,èr,two,今天是二月一号。,Today is February first.
+63,4,Numbers & Measure Words,三,sān,three,我买了三本书。,I bought three books.
+64,4,Numbers & Measure Words,四,sì,four,我们四点见。,See you at four.
+65,4,Grammar & Expressions,哪儿,nǎr,where,你住哪儿？,Where do you live?
+66,4,Places & Directions,那儿,nàr,there,银行在那儿。,The bank is over there.
+67,4,People & Family,我,wǒ,I; me,我喜欢学习汉语。,I like studying Chinese.
+68,4,Transport & Travel,回,huí,return; go back,晚上我回宿舍。,I return to my dorm in the evening.
+69,4,Study & Language,学校,xuéxiào,school,学校离这里很近。,The school is close to here.
+70,4,Communication & Social,再见,zàijiàn,goodbye,老师，再见！,"Goodbye, teacher!"
+71,4,Communication & Social,对不起,duìbuqǐ,sorry,对不起，我迟到了。,"Sorry, I'm late."
+72,4,Communication & Social,没关系,méi guānxi,it does not matter; that's all right,没关系，慢慢来。,It's all right; take your time.
+73,4,Places & Directions,天安门,Tiān’ān Mén,Tian'anmen (Gate of Heavenly Peace),我们明天去天安门。,We're going to Tian'anmen tomorrow.
+74,5,Grammar & Expressions,这,zhè,this,这是我的手机。,This is my phone.
+75,5,Grammar & Expressions,是,shì,to be,她是我的同学。,She is my classmate.
+76,5,Work & Professions,老师,lǎoshī,teacher,老师正在讲课。,The teacher is teaching.
+77,5,People & Family,您,nín,you (polite),您好，请坐。,"Hello, please sit down."
+78,5,Communication & Social,请,qǐng,please; invite,请喝茶。,Please have some tea.
+79,5,Verbs & Actions,进,jìn,enter; come in,请进我的办公室。,Please come into my office.
+80,5,Verbs & Actions,坐,zuò,sit,你坐这儿吧。,"Sit here, please."
+81,5,Food & Drink,喝,hē,drink,我每天喝水。,I drink water every day.
+82,5,Food & Drink,茶,chá,tea,我喜欢喝绿茶。,I like drinking green tea.
+83,5,Communication & Social,谢谢,xièxie,thank,谢谢你的帮助。,Thank you for your help.
+84,5,Communication & Social,不客气,bú kèqi,you're welcome,不客气，我很高兴能帮你。,You're welcome; I'm glad I could help.
+85,5,Grammar & Expressions,客气,kèqi,polite; courteous,你太客气了。,You're too kind.
+86,5,Work & Professions,工作,gōngzuò,work; job,她在医院工作。,She works at a hospital.
+87,5,Health & Feelings,身体,shēntǐ,body; health,锻炼对身体好。,Exercise is good for your health.
+88,5,Health & Feelings,身,shēn,body,他一身是汗。,He is covered in sweat.
+89,5,Numbers & Measure Words,十,shí,ten,我买了十个苹果。,I bought ten apples.
+90,5,Time & Dates,日,rì,sun; day,今天是一月九日。,Today is January ninth.
+91,6,Communication & Social,请问,qǐngwèn,excuse me; may I ask,请问，图书馆在哪儿？,"Excuse me, where is the library?"
+92,6,Communication & Social,问,wèn,ask; inquire,我想问一个问题。,I'd like to ask a question.
+93,6,People & Family,贵姓,guìxìng,your honorable surname,请问您贵姓？,May I ask your surname?
+94,6,People & Family,姓,xìng,surname; be surnamed,我姓林。,My surname is Lin.
+95,6,People & Family,叫,jiào,call; be named,她叫小王。,Her name is Xiao Wang.
+96,6,People & Family,名字,míngzi,name,你的名字很好听。,Your name sounds lovely.
+97,6,Grammar & Expressions,哪,nǎ,which,你喜欢哪本书？,Which book do you like?
+98,6,Places & Directions,国,guó,country; nation,这个国家很大。,This country is large.
+99,6,People & Family,人,rén,person; human being,那个人是我的老师。,That person is my teacher.
+100,6,People & Family,认识,rènshi,know; be acquainted with,我认识她的姐姐。,I know her older sister.
+101,6,Health & Feelings,高兴,gāoxìng,glad; happy,见到你我很高兴。,I'm happy to see you.
+102,6,Grammar & Expressions,也,yě,also; too,我也喜欢茶。,I like tea too.
+103,6,Study & Language,学习,xuéxí,learn; study,我们一起学习吧。,Let's study together.
+104,6,Grammar & Expressions,什么,shénme,what,你想吃什么？,What would you like to eat?
+105,6,Study & Language,发音,fāyīn,pronunciation; pronounce,这个字的发音很难。,The pronunciation of this character is difficult.
+106,6,Study & Language,汉字,Hànzì,Chinese characters,我每天写汉字。,I write Chinese characters every day.
+107,6,Study & Language,书,shū,book,桌子上有一本书。,There is a book on the table.
+108,6,Grammar & Expressions,谁,shéi/shuí,who,今天谁来上课？,Who is coming to class today?
+109,6,Grammar & Expressions,的,de,attributive or possessive particle,这是我的书。,This is my book.
+110,6,Grammar & Expressions,那,nà,that,那是我的学校。,That is my school.
+111,6,Study & Language,杂志,zázhì,magazine,我买了一本杂志。,I bought a magazine.
+112,6,Study & Language,……文,……wén,(written) language,我能读一点儿英文。,I can read a little English.
+113,6,Study & Language,中文,Zhōngwén,Chinese,她的中文很好。,Her Chinese is very good.
+114,6,Study & Language,阿拉伯文,Ālābówén,Arabic,这是一本阿拉伯文书。,This is a book in Arabic.
+115,6,Study & Language,德文,Déwén,German,我看不懂德文。,I can't read German.
+116,6,Study & Language,俄文,Éwén,Russian,这本杂志是俄文的。,This magazine is in Russian.
+117,6,Study & Language,法文,Fǎwén,French,她会写法文。,She can write in French.
+118,6,Study & Language,韩文,Hánwén,Korean,这张纸上有韩文。,There is Korean writing on this sheet of paper.
+119,6,Study & Language,日文,Rìwén,Japanese,老师在读日文。,The teacher is reading Japanese.
+120,6,Study & Language,西班牙文,Xībānyáwén,Spanish,这是一封西班牙文信。,This is a letter in Spanish.
+121,6,Study & Language,英文,Yīngwén,English,我喜欢读英文书。,I like reading English books.
+122,6,People & Family,朋友,péngyou,friend,我的朋友住在广州。,My friend lives in Guangzhou.
+123,6,People & Family,麦克,Màikè,Mike,麦克在图书馆。,Mike is at the library.
+124,6,People & Family,张东,Zhāng Dōng,Zhang Dong,张东是新同学。,Zhang Dong is a new classmate.
+125,6,People & Family,张,Zhāng,Zhang (surname),这位老师姓张。,This teacher's surname is Zhang.
+126,6,Places & Directions,中国,Zhōngguó,China,我在中国学习。,I study in China.
+127,6,Places & Directions,德国,Déguó,Germany,她来自德国。,She comes from Germany.
+128,6,Places & Directions,俄国,Éguó,Russia,他来自俄国。,He comes from Russia.
+129,6,Places & Directions,法国,Fǎguó,France,我想去法国旅行。,I want to travel to France.
+130,6,Places & Directions,韩国,Hánguó,Republic of Korea,她是韩国人。,She is Korean.
+131,6,Places & Directions,美国,Měiguó,United States,我的朋友来自美国。,My friend comes from the United States.
+132,6,Places & Directions,日本（国）,Rìběn (guó),Japan,我想去日本旅游。,I want to travel to Japan.
+133,6,Places & Directions,英国,Yīngguó,United Kingdom,他在英国留学。,He studies abroad in the United Kingdom.
+134,7,Time & Dates,中午,zhōngwǔ,noon,中午我们一起吃饭。,Let's eat lunch together at noon.
+135,7,Food & Drink,吃,chī,eat,你想吃什么菜？,What dish would you like to eat?
+136,7,Food & Drink,饭,fàn,meal; rice,饭做好了。,The meal is ready.
+137,7,Places & Directions,食堂,shítáng,dining hall,我们去食堂吃饭吧。,Let's eat at the dining hall.
+138,7,Food & Drink,馒头,mántou,steamed bun without filling,我早上吃两个馒头。,I eat two steamed buns in the morning.
+139,7,Verbs & Actions,要,yào,want; desire,我要一杯茶。,I'd like a cup of tea.
+140,7,Numbers & Measure Words,个,gè,general measure word,我买了一个苹果。,I bought an apple.
+141,7,Food & Drink,米饭,mǐfàn,cooked rice,我想吃米饭。,I'd like some cooked rice.
+142,7,Food & Drink,米,mǐ,rice (grain),我买了一袋米。,I bought a bag of rice.
+143,7,Daily Life & Objects,碗,wǎn,bowl,请给我一个碗。,Please give me a bowl.
+144,7,Food & Drink,鸡蛋,jīdàn,chicken egg,我每天吃鸡蛋。,I eat eggs every day.
+145,7,Nature & Animals,鸡,jī,chicken,院子里有一只鸡。,There is a chicken in the yard.
+146,7,Food & Drink,蛋,dàn,egg,盒子里有几个蛋。,There are several eggs in the box.
+147,7,Food & Drink,汤,tāng,soup,这碗汤很好喝。,This bowl of soup is delicious.
+148,7,Food & Drink,啤酒,píjiǔ,beer,桌上有一瓶啤酒。,There is a bottle of beer on the table.
+149,7,Food & Drink,酒,jiǔ,alcoholic drink; wine,他不喝酒。,He doesn't drink alcohol.
+150,7,Grammar & Expressions,这些,zhèxiē,these,这些书都是我的。,These books are all mine.
+151,7,Numbers & Measure Words,些,xiē,some; indefinite quantity measure,我想买些水果。,I want to buy some fruit.
+152,7,Numbers & Measure Words,一些,yìxiē,some; a few; a little,我需要一些时间。,I need some time.
+153,7,Grammar & Expressions,那些,nàxiē,those,那些人是我的同学。,Those people are my classmates.
+154,7,Food & Drink,饺子,jiǎozi,dumpling,我们晚上吃饺子。,We'll eat dumplings tonight.
+155,7,Food & Drink,包子,bāozi,steamed stuffed bun,我买了两个包子。,I bought two stuffed buns.
+156,7,Food & Drink,面条儿,miàntiáor,noodles,她喜欢吃面条儿。,She likes eating noodles.
+157,7,People & Family,玛丽,Mǎlì,Mary,玛丽正在学中文。,Mary is studying Chinese.
+158,8,Shopping & Money,买,mǎi,buy,我要买一件衣服。,I want to buy a piece of clothing.
+159,8,Food & Drink,水果,shuǐguǒ,fruit,我每天吃水果。,I eat fruit every day.
+160,8,Food & Drink,苹果,píngguǒ,apple,这个苹果很甜。,This apple is sweet.
+161,8,Numbers & Measure Words,斤,jīn,jin (0.5 kg),我要两斤橘子。,I'd like two jin of tangerines.
+162,8,Numbers & Measure Words,公斤,gōngjīn,kilogram,这袋米重五公斤。,This bag of rice weighs five kilograms.
+163,8,Grammar & Expressions,多少,duōshao,how much; how many,一共多少钱？,How much is it altogether?
+164,8,Numbers & Measure Words,多,duō,many; much,这里的人很多。,There are many people here.
+165,8,Numbers & Measure Words,少,shǎo,few; little,今天的作业很少。,There is little homework today.
+166,8,Shopping & Money,块（元）,kuài (yuán),yuan; kuai,这个包三十块。,This bag costs thirty yuan.
+167,8,Shopping & Money,毛（角）,máo (jiǎo),mao; jiao (0.1 yuan),这支笔一块五毛。,This pen costs one yuan and five mao.
+168,8,Shopping & Money,分,fēn,fen (0.01 yuan),我还有五分钱。,I still have five fen.
+169,8,Shopping & Money,贵,guì,expensive,这件衣服太贵了。,This garment is too expensive.
+170,8,Grammar & Expressions,太……了,tài……le,too; excessively,这双鞋太小了。,These shoes are too small.
+171,8,Shopping & Money,便宜,piányi,cheap; inexpensive,这本书很便宜。,This book is inexpensive.
+172,8,Numbers & Measure Words,（一）点儿,(yì) diǎnr,a little; a bit,请给我一点儿水。,Please give me a little water.
+173,8,Shopping & Money,来,lái,buy; have (when ordering),请来两碗面条。,"Two bowls of noodles, please."
+174,8,Grammar & Expressions,吧,ba,suggestion or request particle,我们去公园吧。,Let's go to the park.
+175,8,Grammar & Expressions,还,hái,still; also; in addition,我还想买水果。,I also want to buy fruit.
+176,8,Shopping & Money,别的,bié de,other,你还有别的吗？,Do you have anything else?
+177,8,Food & Drink,橘子,júzi,tangerine,这些橘子很甜。,These tangerines are sweet.
+178,8,Grammar & Expressions,怎么,zěnme,how,怎么去学校？,How do I get to school?
+179,8,Shopping & Money,卖,mài,sell,这家店卖什么？,What does this store sell?
+180,8,Numbers & Measure Words,两,liǎng,two,我有两个弟弟。,I have two younger brothers.
+181,8,Shopping & Money,一共,yígòng,altogether; in total,一共五十块。,The total is fifty yuan.
+182,8,Verbs & Actions,给,gěi,give,请给我一杯水。,Please give me a glass of water.
+183,8,Shopping & Money,找,zhǎo,give change,找你十块钱。,Here is ten yuan in change.
+184,9,Time & Dates,下午,xiàwǔ,afternoon,下午我去医院。,I'm going to the hospital in the afternoon.
+185,9,Time & Dates,上午,shàngwǔ,morning,上午我有汉语课。,I have Chinese class in the morning.
+186,9,Places & Directions,图书馆,túshūguǎn,library,图书馆很安静。,The library is quiet.
+187,9,Shopping & Money,换,huàn,change; exchange,我想换一些人民币。,I want to exchange some money for RMB.
+188,9,People & Family,小姐,xiǎojiě,Miss; young lady,王小姐在办公室。,Miss Wang is in the office.
+189,9,Work & Professions,营业员,yíngyèyuán,clerk; sales assistant,营业员正在帮客人。,The sales assistant is helping a customer.
+190,9,Shopping & Money,人民币,rénmínbì,renminbi (RMB),我用人民币买书。,I buy books with RMB.
+191,9,Numbers & Measure Words,百,bǎi,hundred,这本书一百块。,This book costs one hundred yuan.
+192,9,Numbers & Measure Words,千,qiān,thousand,学校有三千名学生。,The school has three thousand students.
+193,9,Numbers & Measure Words,万,wàn,ten thousand,这辆车值五万块。,This car is worth fifty thousand yuan.
+194,9,Shopping & Money,美元,měiyuán,US dollar,我有二十美元。,I have twenty US dollars.
+195,9,Shopping & Money,港币,gǎngbì,Hong Kong dollar,这里可以换港币吗？,Can I exchange Hong Kong dollars here?
+196,9,Shopping & Money,日元,rìyuán,Japanese yen,我想换一点儿日元。,I want to exchange some money for Japanese yen.
+197,9,Shopping & Money,韩元,hányuán,South Korean won,他带了一些韩元。,He brought some South Korean won.
+198,9,Shopping & Money,欧元,ōuyuán,euro,这张票要十欧元。,This ticket costs ten euros.
+199,9,Verbs & Actions,等,děng,wait,我在门口等你。,I'll wait for you at the entrance.
+200,9,Time & Dates,一会儿,yíhuìr,a little while,请坐一会儿。,Please sit for a little while.
+201,9,People & Family,先生,xiānsheng,Mr.; sir,李先生今天不在。,Mr. Li is not here today.
+202,9,Numbers & Measure Words,数,shǔ,count,请数一下儿这些书。,Please count these books.
+203,10,Places & Directions,办公室,bàngōngshì,office,老师在办公室里。,The teacher is in the office.
+204,10,Work & Professions,办公,bàn gōng,work in an office,她在家办公。,She works from home.
+205,10,Verbs & Actions,找,zhǎo,look for,我正在找我的手机。,I'm looking for my phone.
+206,10,Places & Directions,在,zài,be at; in; at,我在学校学习。,I study at school.
+207,10,Daily Life & Objects,家,jiā,home; measure word for families or businesses,今天我想回家。,I want to go home today.
+208,10,Grammar & Expressions,呢,ne,modal particle indicating a continuing situation,他还在睡觉呢。,He is still sleeping.
+209,10,Daily Life & Objects,住,zhù,live; reside,我住在学校附近。,I live near the school.
+210,10,Numbers & Measure Words,号,hào,number,我住在三号楼。,I live in Building Three.
+211,10,Daily Life & Objects,楼,lóu,building,这座楼很高。,This building is tall.
+212,10,Daily Life & Objects,门,mén,door; gate,请把门关上。,Please close the door.
+213,10,Numbers & Measure Words,零（〇）,líng,zero,这个号码里有两个零。,There are two zeros in this number.
+214,10,Daily Life & Objects,房间,fángjiān,room,我的房间很干净。,My room is very clean.
+215,10,Communication & Social,知道,zhīdào,know,你知道他的名字吗？,Do you know his name?
+216,10,Communication & Social,电话,diànhuà,telephone,我晚上给你打电话。,I'll call you tonight.
+217,10,Daily Life & Objects,电,diàn,electricity,房间里没有电。,There is no electricity in the room.
+218,10,Communication & Social,话,huà,words; speech,我没听懂他的话。,I didn't understand his words.
+219,10,Numbers & Measure Words,号码,hàomǎ,number,你的电话号码是多少？,What is your phone number?
+220,10,Daily Life & Objects,手机,shǒujī,mobile phone,我的手机没电了。,My phone is out of battery.
+221,10,Health & Feelings,手,shǒu,hand,请举手回答。,Please raise your hand to answer.
+222,10,People & Family,李昌浩,Lǐ Chānghào,Lee Changho,李昌浩会下围棋。,Lee Changho can play Go.
+223,11,Work & Professions,秘书,mìshū,secretary,秘书正在写邮件。,The secretary is writing an email.
+224,11,Time & Dates,先,xiān,first; beforehand,我们先吃饭，再学习。,"Let's eat first, then study."
+225,11,People & Family,介绍,jièshào,introduce,请介绍一下儿自己。,Please introduce yourself briefly.
+226,11,Numbers & Measure Words,一下儿,yíxiàr,briefly; give it a try,我想休息一下儿。,I'd like to rest for a moment.
+227,11,Work & Professions,校长,xiàozhǎng,principal; university president,校长今天很忙。,The principal is busy today.
+228,11,Numbers & Measure Words,位,wèi,polite measure word for people,这位老师很友好。,This teacher is very friendly.
+229,11,Work & Professions,教授,jiàoshòu,professor,王教授教汉语。,Professor Wang teaches Chinese.
+230,11,Communication & Social,欢迎,huānyíng,welcome; greet,欢迎来我们学校。,Welcome to our school.
+231,11,Study & Language,留学生,liúxuéshēng,international student,我是泰国留学生。,I am an international student from Thailand.
+232,11,Study & Language,留学,liú xué,study abroad,她想去中国留学。,She wants to study abroad in China.
+233,11,People & Family,我们,wǒmen,we; us,我们一起复习吧。,Let's review together.
+234,11,People & Family,你们,nǐmen,you (plural),你们明天有课吗？,Do you have class tomorrow?
+235,11,People & Family,他们,tāmen,they; them,他们住在同一栋楼。,They live in the same building.
+236,11,Grammar & Expressions,都,dōu,all; both,大家都喜欢她。,Everyone likes her.
+237,11,Grammar & Expressions,和,hé,and,我和朋友去公园。,My friend and I are going to the park.
+238,11,Numbers & Measure Words,俩,liǎ,two (people),我俩都是学生。,Both of us are students.
+239,11,Study & Language,学生,xuésheng,student,这儿有很多学生。,There are many students here.
+240,11,Communication & Social,没什么,méi shénme,never mind; it doesn't matter,没什么，你不用担心。,It's nothing; don't worry.
+241,11,People & Family,马,Mǎ,Ma (Chinese surname),那位老师姓马。,That teacher's surname is Ma.
+242,11,People & Family,田芳,Tián Fāng,Tian Fang,田芳是我们班的同学。,Tian Fang is in our class.
+243,11,People & Family,罗兰,Luólán,Rolande,罗兰正在学法语。,Rolande is studying French.
+244,11,People & Family,爱德华,Àidéhuá,Edward,爱德华喜欢运动。,Edward likes sports.
+245,11,Work & Professions,经理,jīnglǐ,manager,她是公司的经理。,She is the company manager.
+246,11,Work & Professions,护士,hùshi,nurse,我姐姐是一名护士。,My older sister is a nurse.
+247,11,Work & Professions,律师,lǜshī,lawyer,他是一名律师。,He is a lawyer.
+248,11,Work & Professions,大夫,dàifu,doctor,我想找大夫看看。,I want to see a doctor.
+249,11,Work & Professions,记者,jìzhě,reporter,记者正在采访老师。,The reporter is interviewing the teacher.
+250,12,Study & Language,语言,yǔyán,language,我想学习两种语言。,I want to learn two languages.
+251,12,Study & Language,大学,dàxué,university,她在大学学习经济。,She studies economics at university.
+252,12,Grammar & Expressions,怎么样,zěnmeyàng,how; how about,你的汉语学得怎么样？,How is your Chinese study going?
+253,12,Health & Feelings,觉得,juéde,feel; think,我觉得这个问题很容易。,I think this question is easy.
+254,12,Study & Language,语法,yǔfǎ,grammar,汉语语法有点儿难。,Chinese grammar is a little difficult.
+255,12,Communication & Social,听,tīng,listen,我在听音乐。,I'm listening to music.
+256,12,Communication & Social,说,shuō,say; speak,请慢一点儿说。,Please speak a little more slowly.
+257,12,Grammar & Expressions,比较,bǐjiào,relatively; compare,这个房间比较安静。,This room is relatively quiet.
+258,12,Grammar & Expressions,容易,róngyì,easy,这个字很容易写。,This character is easy to write.
+259,12,Grammar & Expressions,但是,dànshì,but,我很累，但是还想学习。,"I'm tired, but I still want to study."
+260,12,Study & Language,读,dú,read,她每天读一本书。,She reads a book every day.
+261,12,Study & Language,写,xiě,write,我会写自己的名字。,I can write my own name.
+262,12,Grammar & Expressions,给,gěi,to; for,我给你写一封信。,I'll write you a letter.
+263,12,Grammar & Expressions,新,xīn,new,这是我的新手机。,This is my new phone.
+264,12,People & Family,同学,tóngxué,classmate; schoolmate,他是我的同学。,He is my classmate.
+265,12,People & Family,同屋,tóngwū,roommate,我和同屋一起做饭。,I cook with my roommate.
+266,12,Study & Language,班,bān,class,我们班有二十个学生。,Our class has twenty students.
+267,12,Study & Language,北京语言大学,Běijīng Yǔyán Dàxué,Beijing Language and Culture University,她在北京语言大学学习。,She studies at Beijing Language and Culture University.
+268,12,People & Family,林,Lín,Lin (Chinese surname),林老师今天有课。,Teacher Lin has class today.
+269,12,Study & Language,文学,wénxué,literature,她喜欢中国文学。,She likes Chinese literature.
+270,12,Study & Language,历史,lìshǐ,history,我对中国历史感兴趣。,I'm interested in Chinese history.
+271,12,Study & Language,法律,fǎlǜ,law,他在大学学习法律。,He studies law at university.
+272,12,Study & Language,经济,jīngjì,economy; economics,我以前学习经济。,I used to study economics.
+273,13,Grammar & Expressions,没（有）,méi (yǒu),not have; not yet; did not,我没有带手机。,I didn't bring my phone.
+274,13,Daily Life & Objects,箱子,xiāngzi,box; case; trunk,箱子里有衣服。,There are clothes in the suitcase.
+275,13,Verbs & Actions,有,yǒu,have; there be,学校里有一家银行。,There is a bank on campus.
+276,13,Places & Directions,这儿,zhèr,here,请在这儿等我。,Please wait for me here.
+277,13,Grammar & Expressions,重,zhòng,heavy,这个箱子很重。,This box is heavy.
+278,13,Clothing & Colors,黑,hēi,black,我想买一件黑衣服。,I'd like to buy a black garment.
+279,13,Clothing & Colors,红,hóng,red,她穿着红裙子。,She is wearing a red skirt.
+280,13,Grammar & Expressions,轻,qīng,light (in weight),这个包很轻。,This bag is lightweight.
+281,13,Grammar & Expressions,旧,jiù,old; used,这本书很旧了。,This book is quite old.
+282,13,Health & Feelings,药,yào,medicine; drug,别忘了带药。,Don't forget to bring your medicine.
+283,13,Health & Feelings,中药,zhōngyào,traditional Chinese medicine,这家药店卖中药。,This pharmacy sells traditional Chinese medicine.
+284,13,Health & Feelings,西药,xīyào,Western medicine,那家药店有西药。,That pharmacy has Western medicine.
+285,13,Food & Drink,茶叶,cháyè,tea leaves,我买了一盒茶叶。,I bought a box of tea leaves.
+286,13,Places & Directions,里,li,inside,包里有一本词典。,There is a dictionary inside the bag.
+287,13,Daily Life & Objects,日用品,rìyòngpǐn,daily necessities,超市里有很多日用品。,The supermarket has many daily necessities.
+288,13,Numbers & Measure Words,件,jiàn,"measure word for clothes, articles",我想买两件衣服。,I'd like to buy two garments.
+289,13,Clothing & Colors,衣服,yīfu,clothes,我正在洗衣服。,I'm washing clothes.
+290,13,Numbers & Measure Words,把,bǎ,measure word for objects with a handle,门口有一把雨伞。,There is an umbrella by the door.
+291,13,Daily Life & Objects,雨伞,yǔsǎn,umbrella,别忘了带雨伞。,Don't forget to bring an umbrella.
+292,13,Nature & Animals,雨,yǔ,rain,外面的雨很大。,It's raining heavily outside.
+293,13,Daily Life & Objects,平板电脑,píngbǎn diànnǎo,tablet computer,我用平板电脑学习汉语。,I use a tablet to study Chinese.
+294,13,Numbers & Measure Words,本,běn,measure word for books,她买了三本杂志。,She bought three magazines.
+295,13,Study & Language,词典,cídiǎn,dictionary,我用词典查生词。,I use a dictionary to look up new words.
+296,13,Daily Life & Objects,优盘,yōupán,USB flash drive,我把文件放在优盘里。,I saved the file on a USB drive.
+297,13,Numbers & Measure Words,支,zhī,"measure word for pens, pencils",请借给我一支笔。,Please lend me a pen.
+298,13,Daily Life & Objects,毛笔,máobǐ,writing brush,他用毛笔写汉字。,He writes Chinese characters with a brush.
+299,13,Daily Life & Objects,笔,bǐ,pen,我的笔在桌子上。,My pen is on the table.
+300,14,Work & Professions,经理,jīnglǐ,manager,这位经理很忙。,This manager is very busy.
+301,14,Time & Dates,好久,hǎojiǔ,a long time,好久没见了！,Long time no see!
+302,14,Grammar & Expressions,啊,à,ah; oh (interjection),啊，我明白了！,"Oh, I understand now!"
+303,14,Grammar & Expressions,马马虎虎,mǎmǎhūhū,so-so; just passable,我的汉语水平马马虎虎。,My Chinese level is so-so.
+304,14,Time & Dates,最近,zuìjìn,recently; lately,最近我每天复习汉语。,Lately I've been reviewing Chinese every day.
+305,14,Time & Dates,刚,gāng,just; only just,我刚下课。,I just finished class.
+306,14,Study & Language,开学,kāixué,school starts; start of term,我们下个星期开学。,Our term starts next week.
+307,14,Communication & Social,开,kāi,open; turn on,请开门。,Please open the door.
+308,14,Grammar & Expressions,有一点儿,yǒuyìdiǎnr,a little; somewhat,我有一点儿累。,I'm a little tired.
+309,14,Grammar & Expressions,还是,háishi,or (in a question); still,你喝茶还是喝咖啡？,Would you like tea or coffee?
+310,14,Food & Drink,咖啡,kāfēi,coffee,我早上喝一杯咖啡。,I drink a cup of coffee in the morning.
+311,14,Numbers & Measure Words,杯,bēi,cup; measure word for cups,请给我两杯水。,Please give me two glasses of water.
+312,14,Transport & Travel,车,chē,vehicle; car,门口有一辆车。,There is a vehicle at the entrance.
+313,14,Transport & Travel,自行车,zìxíngchē,bicycle,我骑自行车去学校。,I ride my bicycle to school.
+314,14,Transport & Travel,汽车,qìchē,car; automobile,他买了一辆汽车。,He bought a car.
+315,14,Transport & Travel,摩托车,mótuōchē,motorcycle,弟弟骑摩托车上班。,My younger brother rides a motorcycle to work.
+316,14,Transport & Travel,出租车,chūzūchē,taxi,我们坐出租车回家。,Let's take a taxi home.
+317,14,Clothing & Colors,颜色,yánsè,color,你最喜欢什么颜色？,What is your favorite color?
+318,14,Clothing & Colors,蓝,lán,blue,今天的天空很蓝。,The sky is very blue today.
+319,14,Numbers & Measure Words,辆,liàng,measure word for vehicles,我有一辆自行车。,I have a bicycle.
+320,14,People & Family,关,Guān,Guan (Chinese surname),那位老师姓关。,That teacher's surname is Guan.
+321,14,Health & Feelings,累,lèi,tired,上课以后我很累。,I am tired after class.
+322,14,Health & Feelings,困,kùn,sleepy,我太困了，想睡觉。,I'm so sleepy that I want to go to bed.
+323,14,Health & Feelings,饿,è,hungry,我饿了，我们吃饭吧。,I'm hungry; let's eat.
+324,14,Health & Feelings,冷,lěng,cold,这儿冬天很冷。,It is cold here in winter.
+325,14,Health & Feelings,渴,kě,thirsty,我很渴，想喝水。,I'm thirsty and want some water.
+326,14,Clothing & Colors,衬衣,chènyī,shirt,他穿着白衬衣。,He is wearing a white shirt.
+327,14,Clothing & Colors,毛衣,máoyī,sweater,这件毛衣很暖和。,This sweater is warm.
+328,14,Clothing & Colors,包,bāo,bag,我的书在包里。,My book is in my bag.
+329,14,Clothing & Colors,黄,huáng,yellow,这朵花是黄的。,This flower is yellow.
+330,14,Clothing & Colors,灰,huī,gray,我想买灰色的毛衣。,I want to buy a gray sweater.
+331,14,Clothing & Colors,绿,lǜ,green,这里的树很绿。,The trees here are very green.
+332,14,Clothing & Colors,鞋,xié,shoes,我的鞋有点儿小。,My shoes are a little small.
+333,14,Food & Drink,水,shuǐ,water,每天记得喝水。,Remember to drink water every day.
+334,14,Grammar & Expressions,忽然,hūrán,suddenly,天忽然黑了。,The sky suddenly grew dark.
+335,14,Verbs & Actions,看见,kànjiàn,see; catch sight of,我在食堂看见了老师。,I saw my teacher in the dining hall.
+336,14,People & Family,它,tā,it,这是我的猫，它很可爱。,This is my cat; it is very cute.
+337,14,Communication & Social,送,sòng,give as a gift; escort; deliver,我想送她一本书。,I'd like to give her a book as a gift.
+338,14,Grammar & Expressions,好看,hǎokàn,good-looking; attractive,这条裙子很好看。,This skirt looks very nice.
+339,14,Transport & Travel,好骑,hǎoqí,easy or comfortable to ride,这辆自行车很好骑。,This bicycle is easy to ride.
+340,14,Transport & Travel,骑,qí,ride,他骑车去银行。,He rides his bike to the bank.
+341,14,Time & Dates,每天,měitiān,every day,我每天写汉字。,I write Chinese characters every day.
+342,14,Communication & Social,来,lái,come,你明天来学校吗？,Will you come to school tomorrow?
+343,15,Numbers & Measure Words,全,quán,all; whole,全班同学都来了。,The whole class has arrived.
+344,15,Daily Life & Objects,照片,zhàopiàn,photo; photograph,这张照片里有我的家人。,My family is in this photo.
+345,15,Numbers & Measure Words,张,zhāng,measure word for flat objects,请给我一张纸。,Please give me a sheet of paper.
+346,15,Verbs & Actions,看,kàn,look; watch; read,我晚上看电影。,I watch movies in the evening.
+347,15,People & Family,姐姐,jiějie,older sister,我姐姐在公司工作。,My older sister works at a company.
+348,15,Grammar & Expressions,只,zhǐ,only; merely,我只买了一本书。,I only bought one book.
+349,15,Verbs & Actions,做,zuò,do; make,我在做作业。,I'm doing homework.
+350,15,Work & Professions,大夫,dàifu,doctor,我爸爸是大夫。,My father is a doctor.
+351,15,Places & Directions,医院,yīyuàn,hospital,医院离学校不远。,The hospital is not far from school.
+352,15,Work & Professions,公司,gōngsī,company,她在一家中国公司工作。,She works at a Chinese company.
+353,15,Shopping & Money,商店,shāngdiàn,shop; store,学校附近有一家商店。,There is a shop near the school.
+354,15,Work & Professions,律师,lǜshī,lawyer,我哥哥是一名律师。,My older brother is a lawyer.
+355,15,Work & Professions,外贸,wàimào,foreign trade,她在外贸公司工作。,She works for a foreign trade company.
+356,15,Grammar & Expressions,小,xiǎo,small,这双鞋太小了。,These shoes are too small.
+357,15,Work & Professions,员工,yuángōng,employee; staff member,这家公司有很多员工。,This company has many employees.
+358,15,Time & Dates,大概,dàgài,approximately; probably,这里大概有两百名学生。,There are approximately two hundred students here.
+359,15,Numbers & Measure Words,多,duō,many; much,她的朋友很多。,She has many friends.
+360,15,Transport & Travel,外国,wàiguó,foreign country; overseas,我想去外国学习。,I want to study in a foreign country.
+361,16,Time & Dates,现在,xiànzài,now; at present,现在是下午三点。,It is three in the afternoon now.
+362,16,Grammar & Expressions,跟,gēn,with; and; follow,我跟朋友一起吃饭。,I eat with my friend.
+363,16,Grammar & Expressions,一起,yìqǐ,together,我们一起去图书馆吧。,Let's go to the library together.
+364,16,People & Family,咱们,zánmen,we; us (including listener),咱们现在出发吧。,Let's leave now.
+365,16,Verbs & Actions,走,zǒu,walk; go,我每天走路去上课。,I walk to class every day.
+366,16,Time & Dates,常常,chángcháng,often,我常常在宿舍复习。,I often review in my dorm.
+367,16,Study & Language,借,jiè,borrow; lend,我想借一本词典。,I want to borrow a dictionary.
+368,16,Time & Dates,有时候,yǒushíhou,sometimes,我有时候在食堂吃饭。,I sometimes eat in the dining hall.
+369,16,Time & Dates,时候,shíhou,time; moment; when,有空的时候，我喜欢看书。,"When I have free time, I like reading."
+370,16,Verbs & Actions,上网,shàngwǎng,go online; use the internet,我上网查资料。,I go online to look up information.
+371,16,Daily Life & Objects,网,wǎng,net; network,这里的网很慢。,The internet connection here is slow.
+372,16,Study & Language,查,chá,look up; check,我用手机查生词。,I use my phone to look up new words.
+373,16,Study & Language,资料,zīliào,information; materials,这些资料对我很有用。,These materials are very useful to me.
+374,16,Time & Dates,总是,zǒngshì,always,她总是准时到。,She always arrives on time.
+375,16,Places & Directions,宿舍,sùshè,dormitory,我的宿舍离教室很近。,My dormitory is near the classroom.
+376,16,Health & Feelings,安静,ānjìng,quiet,图书馆里很安静。,It is very quiet in the library.
+377,16,Time & Dates,晚上,wǎnshang,evening; night,我晚上学习汉语。,I study Chinese in the evening.
+378,16,Study & Language,复习,fùxí,review; revise,考试以前我要复习。,I need to review before the exam.
+379,16,Study & Language,课文,kèwén,lesson text; text of a lesson,请读今天的课文。,Please read today's lesson text.
+380,16,Study & Language,预习,yùxí,preview; prepare a lesson,我晚上预习明天的课文。,I preview tomorrow's text in the evening.
+381,16,Study & Language,生词,shēngcí,new vocabulary; unfamiliar word,这课有很多生词。,This lesson has many new words.
+382,16,Grammar & Expressions,或者,huòzhě,or (in statements),周末我看书或者看电影。,On weekends I read or watch movies.
+383,16,Study & Language,练习,liànxí,practice; exercise,我每天练习说汉语。,I practice speaking Chinese every day.
+384,16,Communication & Social,聊天儿,liáotiānr,chat,我喜欢跟同学聊天儿。,I like chatting with my classmates.
+385,16,Communication & Social,发,fā,send; issue,请给我发一条消息。,Please send me a message.
+386,16,Daily Life & Objects,微信,wēixìn,WeChat,我们用微信联系。,We keep in touch on WeChat.
+387,16,Daily Life & Objects,收发,shōufā,receive and send,我每天收发邮件。,I receive and send emails every day.
+388,16,Daily Life & Objects,收,shōu,receive; collect,今天我收到了一封信。,I received a letter today.
+389,16,Daily Life & Objects,邮件,yóujiàn,mail; email,老师给我发了邮件。,My teacher sent me an email.
+390,16,Hobbies & Culture,电影,diànyǐng,movie; film,你想看什么电影？,What movie would you like to watch?
+391,16,Hobbies & Culture,电视剧,diànshìjù,TV drama; television series,妈妈喜欢看电视剧。,Mom likes watching TV dramas.
+392,16,Daily Life & Objects,电视,diànshì,television,晚上爸爸看电视。,Dad watches television in the evening.
+393,16,Health & Feelings,休息,xiūxi,rest; take a break,我想休息十分钟。,I'd like to rest for ten minutes.
+394,16,Places & Directions,公园,gōngyuán,park,周末我们去公园散步。,On weekends we go for a walk in the park.
+395,16,Places & Directions,超市,chāoshì,supermarket,我去超市买水果。,I'm going to the supermarket to buy fruit.
+396,16,Daily Life & Objects,东西,dōngxi,thing; stuff,我的东西都在包里。,My things are all in my bag.
+397,17,Grammar & Expressions,在,zài,be doing (progressive marker),她在写汉字呢。,She is writing Chinese characters.
+398,17,Transport & Travel,出来,chūlai,come out,你可以出来一下儿吗？,Could you come out for a moment?
+399,17,Transport & Travel,来,lái,come,请来我家吃饭。,Please come to my home for dinner.
+400,17,Grammar & Expressions,正在,zhèngzài,be in the process of; currently,我正在听课。,I am listening to a lecture.
+401,17,Hobbies & Culture,音乐,yīnyuè,music,我喜欢听音乐。,I like listening to music.
+402,17,Grammar & Expressions,没有,méiyǒu,not have; did not,我没有买那本书。,I didn't buy that book.
+403,17,Grammar & Expressions,正,zhèng,right now; in the middle of,我正吃饭呢。,I'm eating right now.
+404,17,Study & Language,录音,lùyīn,record audio; sound recording,我在给课文录音。,I am recording audio of the lesson text.
+405,17,People & Family,事儿,shìr,matter; affair,我有事儿想跟你说。,I have something to tell you.
+406,17,Study & Language,书店,shūdiàn,bookstore,我去书店买词典。,I'm going to the bookstore to buy a dictionary.
+407,17,Grammar & Expressions,想,xiǎng,think; want; miss,我想学好汉语。,I want to learn Chinese well.
+408,17,Study & Language,汉英,Hàn Yīng,Chinese-English,这本汉英词典很有用。,This Chinese-English dictionary is very useful.
+409,17,Transport & Travel,坐,zuò,sit; take transportation,我坐公共汽车去学校。,I take the bus to school.
+410,17,Transport & Travel,挤,jǐ,crowded; squeeze,早上的地铁很挤。,The subway is crowded in the morning.
+411,17,Transport & Travel,骑,qí,ride,我不会骑摩托车。,I can't ride a motorcycle.
+412,17,Grammar & Expressions,行,xíng,okay; feasible; work,明天见面行吗？,Is it okay to meet tomorrow?
+413,17,Study & Language,学期,xuéqī,semester; academic term,这个学期我有六门课。,I have six courses this semester.
+414,17,Numbers & Measure Words,门,mén,measure word for academic subjects,我选了三门课。,I chose three courses.
+415,17,Study & Language,课,kè,class; lesson; course,今天我有两节课。,I have two lessons today.
+416,17,Study & Language,综合,zōnghé,comprehensive; integrated,上午我们上综合课。,We have an integrated course in the morning.
+417,17,Study & Language,口语,kǒuyǔ,spoken language; oral Chinese,我的口语需要多练习。,My speaking needs more practice.
+418,17,Study & Language,听力,tīnglì,listening comprehension; hearing,我每天练习汉语听力。,I practice Chinese listening every day.
+419,17,Study & Language,阅读,yuèdú,reading; to read,我喜欢上阅读课。,I like attending reading class.
+420,17,Study & Language,文化,wénhuà,culture,我们学习中国文化。,We study Chinese culture.
+421,17,Hobbies & Culture,体育,tǐyù,physical education; sports,下午有体育课。,There is a physical education class in the afternoon.
+422,17,Study & Language,教,jiāo,teach,她教我们汉语。,She teaches us Chinese.
+423,18,Verbs & Actions,修,xiū,repair; fix,我想修我的自行车。,I want to repair my bicycle.
+424,18,Verbs & Actions,顺便,shùnbiàn,while one is at it; conveniently,我去超市，顺便买点儿水果。,I'm going to the supermarket and will buy some fruit while I'm there.
+425,18,Grammar & Expressions,替,tì,on behalf of; in place of,请替我谢谢她。,Please thank her for me.
+426,18,Numbers & Measure Words,盒,hé,box; measure word for boxes,我买了一盒茶叶。,I bought a box of tea leaves.
+427,18,Daily Life & Objects,曲别针,qūbiézhēn,paper clip,请给我一个曲别针。,Please give me a paper clip.
+428,18,Verbs & Actions,拿,ná,take; hold; pick up,他拿着一本书。,He is holding a book.
+429,18,Grammar & Expressions,不用,búyòng,need not; don't need to,你不用等我。,You don't need to wait for me.
+430,18,Verbs & Actions,用,yòng,use,我用电脑写邮件。,I use a computer to write emails.
+431,18,Transport & Travel,旅行,lǚxíng,travel; take a trip,我喜欢和朋友一起旅行。,I like traveling with friends.
+432,18,People & Family,代表,dàibiǎo,representative; represent,她是我们班的代表。,She is our class representative.
+433,18,Transport & Travel,团,tuán,group; delegation,他们是一个旅行团。,They are a tour group.
+434,18,Transport & Travel,参观,cānguān,visit; look around,明天我们参观博物馆。,Tomorrow we'll visit the museum.
+435,18,Work & Professions,当,dāng,act as; serve as; become,他想当老师。,He wants to be a teacher.
+436,18,Communication & Social,翻译,fānyì,translate; interpret,请帮我翻译这句话。,Please help me translate this sentence.
+437,18,Transport & Travel,飞机,fēijī,airplane,我们坐飞机去成都。,We're flying to Chengdu.
+438,18,Transport & Travel,飞,fēi,fly,鸟在天上飞。,Birds fly in the sky.
+439,18,Transport & Travel,火车,huǒchē,train,我想坐火车去旅行。,I want to travel by train.
+440,18,Transport & Travel,回来,huílai,come back; return,你什么时候回来？,When will you come back?
+441,18,Communication & Social,帮忙,bāngmáng,help; lend a hand,你能来帮忙吗？,Can you come and help?
+442,18,Communication & Social,帮,bāng,help; assist,请帮我开门。,Please help me open the door.
+443,18,Verbs & Actions,浇,jiāo,water (plants); pour,我每天给花浇水。,I water the flowers every day.
+444,18,Nature & Animals,花,huā,flower,公园里有很多花。,There are many flowers in the park.
+445,18,Grammar & Expressions,没问题,méi wèntí,no problem,没问题，我可以帮你。,"No problem, I can help you."
+446,18,Communication & Social,问题,wèntí,question; problem,这个问题不难。,This question is not difficult.
+447,19,Communication & Social,光临,guānglín,honor someone with a visit,欢迎光临我们的商店。,Welcome to our store.
+448,19,Clothing & Colors,羽绒服,yǔróngfú,down jacket,今天很冷，我穿羽绒服。,"It's cold today, so I'm wearing a down jacket."
+449,19,Grammar & Expressions,又…又…,yòu…yòu…,both ... and ...,这个包又好看又便宜。,This bag is both attractive and inexpensive.
+450,19,Grammar & Expressions,好看,hǎokàn,pretty; good-looking,这件衣服很好看。,This garment is very pretty.
+451,19,Numbers & Measure Words,一点儿,yìdiǎnr,a little; a bit,请说慢一点儿。,Please speak a little more slowly.
+452,19,Clothing & Colors,长,cháng,long,这条裤子太长了。,These trousers are too long.
+453,19,Clothing & Colors,短,duǎn,short,她的头发很短。,Her hair is short.
+454,19,Clothing & Colors,深,shēn,deep; dark (color),我喜欢深蓝色。,I like dark blue.
+455,19,Clothing & Colors,浅,qiǎn,shallow; light (color),这件衬衣的颜色很浅。,The color of this shirt is light.
+456,19,Shopping & Money,试,shì,try; test,我可以试一下儿吗？,May I try it?
+457,19,Grammar & Expressions,可以,kěyǐ,can; may; be allowed to,这里可以坐吗？,May I sit here?
+458,19,Grammar & Expressions,当然,dāngrán,of course; certainly,当然可以，你请坐。,Of course you can; please sit.
+459,19,Clothing & Colors,肥,féi,loose; wide (clothes); fat,这条裤子有点儿肥。,These trousers are a bit loose.
+460,19,Clothing & Colors,胖,pàng,fat; plump,这只猫很胖。,This cat is plump.
+461,19,Clothing & Colors,瘦,shòu,thin; slim; tight (clothes),这条裤子太瘦了。,These trousers are too tight.
+462,19,Shopping & Money,合适,héshì,suitable; fit well,这件衣服很合适。,This garment fits well.
+463,19,Numbers & Measure Words,种,zhǒng,kind; type (measure word),这种颜色很好看。,This color looks lovely.
+464,19,Shopping & Money,打折,dǎzhé,offer a discount; be on sale,这些鞋正在打折。,These shoes are on sale.
+465,19,Clothing & Colors,毛衣,máoyī,sweater,我买了一件蓝毛衣。,I bought a blue sweater.
+466,19,Food & Drink,面包,miànbāo,bread,我早饭吃面包。,I eat bread for breakfast.
+467,19,Clothing & Colors,鞋,xié,shoes,这双鞋很舒服。,These shoes are comfortable.
+468,19,Numbers & Measure Words,双,shuāng,pair (measure word),我想买两双鞋。,I want to buy two pairs of shoes.
+469,19,Clothing & Colors,薄,báo,thin (of objects),这件衣服太薄了。,This garment is too thin.
+470,19,Clothing & Colors,厚,hòu,thick,冬天我要穿厚衣服。,I need to wear thick clothes in winter.
+471,19,Grammar & Expressions,听说,tīngshuō,hear that; be told,听说明天会下雨。,I heard that it will rain tomorrow.
+472,19,Time & Dates,冬天,dōngtiān,winter,广州的冬天不太冷。,Winter in Guangzhou is not very cold.
+473,19,Health & Feelings,冷,lěng,cold,外边很冷，多穿点儿。,It's cold outside; wear something warmer.
+474,19,Places & Directions,机场,jīchǎng,airport,我们六点去机场。,We're going to the airport at six.
+475,19,Transport & Travel,接,jiē,pick up; receive,我去机场接朋友。,I'm going to the airport to pick up a friend.
+476,19,Hobbies & Culture,展览,zhǎnlǎn,exhibition,周末有一个书法展览。,There is a calligraphy exhibition this weekend.
+477,20,Time & Dates,年,nián,year,我在中国学习一年。,I'm studying in China for one year.
+478,20,Time & Dates,今年,jīnnián,this year,今年我开始学习汉语。,I started learning Chinese this year.
+479,20,Time & Dates,明年,míngnián,next year,明年我还想来中国。,I want to come to China again next year.
+480,20,Time & Dates,后年,hòunián,the year after next,我后年毕业。,I graduate the year after next.
+481,20,Time & Dates,去年,qùnián,last year,去年她去了北京。,She went to Beijing last year.
+482,20,Study & Language,毕业,bìyè,graduate,我明年大学毕业。,I graduate from university next year.
+483,20,Grammar & Expressions,多,duō,how (used to ask degree),你家离学校多远？,How far is your home from school?
+484,20,Time & Dates,多大,duōdà,how old; how big,你今年多大？,How old are you this year?
+485,20,Time & Dates,岁,suì,years old,她今年二十岁。,She is twenty years old this year.
+486,20,Time & Dates,属,shǔ,be born in the year of (zodiac),我属狗。,I was born in the Year of the Dog.
+487,20,Nature & Animals,狗,gǒu,dog,他家有一只狗。,His family has a dog.
+488,20,Nature & Animals,猪,zhū,pig,农场里有很多猪。,There are many pigs on the farm.
+489,20,Time & Dates,生日,shēngrì,birthday,今天是我的生日。,Today is my birthday.
+490,20,Time & Dates,月,yuè,month,我一月回泰国。,I will return to Thailand in January.
+491,20,Time & Dates,号,hào,day of the month; date,我们九号回来。,We'll be back on the ninth.
+492,20,Time & Dates,正好,zhènghǎo,just right; exactly; happen to,今天正好是星期六。,Today happens to be Saturday.
+493,20,Communication & Social,打算,dǎsuàn,plan; intend,我打算去成都旅行。,I plan to travel to Chengdu.
+494,20,Communication & Social,过,guò,celebrate; spend; pass,我们一起过生日吧。,Let's celebrate the birthday together.
+495,20,Study & Language,准备,zhǔnbèi,prepare; get ready,我正在准备考试。,I'm preparing for the exam.
+496,20,Communication & Social,举行,jǔxíng,hold; organize (an event),学校明天举行比赛。,The school will hold a competition tomorrow.
+497,20,Communication & Social,晚会,wǎnhuì,evening party; gala,我们晚上去参加晚会。,We're going to an evening party tonight.
+498,20,Communication & Social,参加,cānjiā,take part in; attend,我想参加汉语比赛。,I want to take part in a Chinese competition.
+499,20,Time & Dates,时间,shíjiān,time,你下午有时间吗？,Do you have time this afternoon?
+500,20,Time & Dates,点钟,diǎnzhōng,o'clock,我们八点钟见。,We'll meet at eight o'clock.
+501,20,Time & Dates,就,jiù,then; as early as; right away,我七点就起床了。,I got up as early as seven.
+502,20,Grammar & Expressions,一定,yídìng,certainly; definitely; must,我明天一定准时到。,I will definitely arrive on time tomorrow.
+503,20,Communication & Social,祝,zhù,wish (someone well),祝你考试顺利。,I wish you success in your exam.
+504,20,Communication & Social,快乐,kuàilè,happy; joyful,祝你每天都快乐。,I wish you happiness every day.
+505,20,Communication & Social,祝你生日快乐,zhù nǐ shēngrì kuàilè,happy birthday to you,祝你生日快乐！,Happy birthday to you!
+506,20,Time & Dates,新年,xīnnián,New Year,祝大家新年快乐。,"Happy New Year, everyone."
+507,20,Time & Dates,春节,Chūnjié,Spring Festival; Lunar New Year,今年春节我回家。,I'll go home for Spring Festival this year.
+508,20,Time & Dates,圣诞节,Shèngdànjié,Christmas,圣诞节我们一起吃饭。,We'll have a meal together on Christmas.
+509,20,Health & Feelings,健康,jiànkāng,health; healthy,运动有益于健康。,Exercise is good for health.
+510,20,Time & Dates,大后年,dàhòunián,the year three years from now,我大后年想去国外工作。,I want to work abroad three years from now.
+511,20,Communication & Social,礼物,lǐwù,gift; present,这是送给你的礼物。,This is a gift for you.
+512,20,Daily Life & Objects,玩具,wánjù,toy,孩子喜欢这个玩具。,The child likes this toy.
+513,20,Time & Dates,出生,chūshēng,be born,我在泰国出生。,I was born in Thailand.
+514,20,Grammar & Expressions,有意思,yǒuyìsi,interesting; fun,这个故事很有意思。,This story is very interesting.
+515,20,Hobbies & Culture,唱歌,chànggē,sing songs,她喜欢在家唱歌。,She likes singing at home.
+516,20,Food & Drink,蛋糕,dàngāo,cake,生日蛋糕真好看。,The birthday cake looks lovely.
+517,20,Hobbies & Culture,玩儿,wánr,play; have fun,周末一起出去玩儿吧。,Let's go out and have fun this weekend.
+518,21,Time & Dates,每,měi,every; each,我每星期复习一次。,I review once every week.
+519,21,Time & Dates,早上,zǎoshang,morning; early morning,早上我喝咖啡。,I drink coffee in the morning.
+520,21,Time & Dates,半,bàn,half,现在七点半。,It is seven thirty now.
+521,21,Daily Life & Objects,起床,qǐchuáng,get up; get out of bed,我每天六点起床。,I get up at six every day.
+522,21,Verbs & Actions,起,qǐ,rise; get up,他从椅子上站起身来。,He stands up from the chair.
+523,21,Daily Life & Objects,床,chuáng,bed,我的床很舒服。,My bed is very comfortable.
+524,21,Food & Drink,早饭,zǎofàn,breakfast,我七点吃早饭。,I eat breakfast at seven.
+525,21,Food & Drink,午饭,wǔfàn,lunch,我们在食堂吃午饭。,We eat lunch in the dining hall.
+526,21,Food & Drink,晚饭,wǎnfàn,dinner; evening meal,你晚饭想吃什么？,What would you like for dinner?
+527,21,Time & Dates,差,chà,be short of; to (time),现在差五分八点。,It is five minutes to eight.
+528,21,Time & Dates,分钟,fēnzhōng,minute,请等我五分钟。,Please wait for me for five minutes.
+529,21,Time & Dates,分,fēn,minute (clock time),现在八点十分。,It is eight ten now.
+530,21,Study & Language,教室,jiàoshì,classroom,我们在教室里学习。,We study in the classroom.
+531,21,Study & Language,上课,shàngkè,attend class; class begins,我们八点上课。,Our class starts at eight.
+532,21,Study & Language,节,jié,measure word for class periods,今天有四节课。,We have four class periods today.
+533,21,Study & Language,下课,xiàkè,finish class; class is over,我们五点下课。,We finish class at five.
+534,21,Time & Dates,以后,yǐhòu,after; later; in the future,下课以后我去图书馆。,I go to the library after class.
+535,21,Places & Directions,操场,cāochǎng,sports ground; playground,学生们在操场跑步。,The students are running on the sports ground.
+536,21,Health & Feelings,锻炼,duànliàn,exercise; train,我每天早上锻炼身体。,I exercise every morning.
+537,21,Daily Life & Objects,洗澡,xǐzǎo,take a bath or shower,运动以后我要洗澡。,I'm going to shower after exercise.
+538,21,Daily Life & Objects,洗,xǐ,wash,我每天洗衣服。,I wash clothes every day.
+539,21,Time & Dates,然后,ránhòu,then; afterward,我先吃饭，然后复习。,I'll eat first and then review.
+540,21,Daily Life & Objects,睡觉,shuìjiào,sleep; go to bed,我晚上十一点睡觉。,I go to bed at eleven at night.
+541,21,Grammar & Expressions,们,men,plural suffix for people,同学们都在教室。,The classmates are all in the classroom.
+542,21,Verbs & Actions,爬,pá,climb,周末我们去爬山。,We're going mountain climbing this weekend.
+543,21,Nature & Animals,山,shān,mountain,那座山很高。,That mountain is very high.
+544,21,Study & Language,年级,niánjí,grade; year of study,我弟弟上大学二年级。,My younger brother is in his second year of university.
+545,21,Transport & Travel,出发,chūfā,depart; set off,我们明天早上出发。,We'll leave tomorrow morning.
+546,21,Time & Dates,前,qián,before; in front of,上课前请关手机。,Please turn off your phone before class.
+547,21,Communication & Social,集合,jíhé,assemble; gather,大家八点在门口集合。,Everyone will gather at the entrance at eight.
+548,21,Transport & Travel,上车,shàngchē,get on a vehicle,请在这里上车。,Please get on the vehicle here.
+549,21,Transport & Travel,下车,xiàchē,get off a vehicle,我在下一站下车。,I'll get off at the next stop.
+550,21,Time & Dates,刻,kè,quarter of an hour,我们三点一刻见。,We'll meet at a quarter past three.
+551,21,Time & Dates,准时,zhǔnshí,on time; punctual,请大家准时到。,"Please arrive on time, everyone."
+552,21,Daily Life & Objects,带,dài,bring; carry; take along,出门别忘了带伞。,Don't forget to take an umbrella when you go out.
+553,21,People & Family,山本,Shānběn,Yamamoto (Japanese surname),山本先生今天来学校。,Mr. Yamamoto is coming to school today.
+554,21,Study & Language,课间,kèjiān,break between classes,课间我和朋友聊天儿。,I chat with friends between classes.
+555,21,Work & Professions,上班,shàngbān,go to work; be at work,爸爸每天八点上班。,Dad starts work at eight every day.
+556,21,Work & Professions,下班,xiàbān,finish work; get off work,妈妈六点下班。,Mom finishes work at six.
+557,22,People & Family,大家,dàjiā,everyone; everybody,大家一起学习吧。,Let's all study together.
+558,22,Communication & Social,谈,tán,talk; discuss,我们想谈一谈旅行计划。,We want to talk about travel plans.
+559,22,People & Family,自己,zìjǐ,oneself; one's own,我自己做作业。,I do my homework by myself.
+560,22,Hobbies & Culture,爱好,àihào,hobby; interest,你的爱好是什么？,What is your hobby?
+561,22,Grammar & Expressions,让,ràng,let; allow; make (someone do),老师让我读课文。,The teacher asks me to read the lesson text.
+562,22,Grammar & Expressions,叫,jiào,call; ask someone to do something,老师叫我们写汉字。,The teacher asks us to write Chinese characters.
+563,22,Hobbies & Culture,京剧,jīngjù,Peking opera,我对京剧很感兴趣。,I'm very interested in Peking opera.
+564,22,Verbs & Actions,喜欢,xǐhuan,like; enjoy,我喜欢喝咖啡。,I like drinking coffee.
+565,22,Grammar & Expressions,非常,fēicháng,very; extremely,今天我非常高兴。,I am extremely happy today.
+566,22,Verbs & Actions,唱,chàng,sing,她会唱中文歌。,She can sing Chinese songs.
+567,22,Hobbies & Culture,玩儿,wánr,play; have fun,孩子们在公园玩儿。,The children are playing in the park.
+568,22,Daily Life & Objects,电脑,diànnǎo,computer,我用电脑学习。,I use a computer to study.
+569,22,Hobbies & Culture,游戏,yóuxì,game,他喜欢玩电脑游戏。,He likes playing computer games.
+570,22,Health & Feelings,感到,gǎndào,feel; sense,我感到有点儿紧张。,I feel a little nervous.
+571,22,Health & Feelings,心情,xīnqíng,mood; state of mind,她今天的心情很好。,She is in a good mood today.
+572,22,Health & Feelings,愉快,yúkuài,happy; pleasant,祝你周末愉快。,Have a pleasant weekend.
+573,22,Hobbies & Culture,业余,yèyú,spare time; amateur,我的业余爱好是书法。,My hobby in my spare time is calligraphy.
+574,22,Time & Dates,以前,yǐqián,before; in the past,我以前在公司工作。,I used to work at a company.
+575,22,Time & Dates,就,jiù,already; as early as; then,她六岁就开始学画画儿。,She started learning to draw at only six.
+576,22,Grammar & Expressions,对,duì,toward; about; regarding,我对汉语很感兴趣。,I'm very interested in Chinese.
+577,22,Hobbies & Culture,书法,shūfǎ,Chinese calligraphy,我想学中国书法。,I want to learn Chinese calligraphy.
+578,22,Grammar & Expressions,特别,tèbié,especially; special,我特别喜欢看电影。,I especially like watching movies.
+579,22,Grammar & Expressions,感兴趣,gǎnxìngqù,be interested in,我对中国历史感兴趣。,I'm interested in Chinese history.
+580,22,Grammar & Expressions,兴趣,xìngqù,interest,他对音乐有兴趣。,He has an interest in music.
+581,22,Work & Professions,派,pài,send; dispatch; assign,公司派她去北京工作。,The company sent her to work in Beijing.
+582,22,Hobbies & Culture,画,huà,draw; paint,她喜欢画鸟。,She likes drawing birds.
+583,22,Hobbies & Culture,画儿,huàr,picture; drawing; painting,墙上有一幅画儿。,There is a painting on the wall.
+584,22,Hobbies & Culture,太极拳,tàijíquán,tai chi,爷爷每天练太极拳。,Grandpa practices tai chi every day.
+585,22,Hobbies & Culture,跳舞,tiàowǔ,dance,她在晚会上跳舞。,She dances at the party.
+586,22,Hobbies & Culture,歌,gē,song,我喜欢这首歌。,I like this song.
+587,22,Hobbies & Culture,足球,zúqiú,football; soccer,周末我们踢足球。,We play football on weekends.
+588,22,Hobbies & Culture,比赛,bǐsài,competition; match; compete,学校有一场足球比赛。,There is a football match at school.
+589,22,Hobbies & Culture,网球,wǎngqiú,tennis,我朋友喜欢打网球。,My friend likes playing tennis.
+590,22,Hobbies & Culture,武术,wǔshù,martial arts,我想学习中国武术。,I want to learn Chinese martial arts.
+591,22,Health & Feelings,惊讶,jīngyà,surprised; astonished,听到这个消息，我很惊讶。,I was surprised to hear the news.
+592,22,People & Family,老外,lǎowài,foreigner (colloquial),那个老外会说汉语。,That foreigner can speak Chinese.
+593,22,Grammar & Expressions,希望,xīwàng,hope; wish,我希望汉语越来越好。,I hope my Chinese gets better and better.
+594,22,Hobbies & Culture,演出,yǎnchū,performance; perform,我们晚上去看演出。,We are going to see a performance tonight.
+595,23,Places & Directions,边,bian,side; edge,门边有一把椅子。,There is a chair beside the door.
+596,23,Places & Directions,东边,dōngbian,east side; east of,食堂在学校东边。,The dining hall is on the east side of the school.
+597,23,Places & Directions,西边,xībian,west side; west of,公园在银行西边。,The park is west of the bank.
+598,23,Places & Directions,南边,nánbian,south side; south of,图书馆在教学楼南边。,The library is south of the teaching building.
+599,23,Places & Directions,北边,běibian,north side; north of,宿舍在学校北边。,The dormitory is on the north side of the school.
+600,23,Places & Directions,前边,qiánbian,in front; front side,超市在学校前边。,The supermarket is in front of the school.
+601,23,Places & Directions,后边,hòubian,behind; back side,车站在医院后边。,The bus stop is behind the hospital.
+602,23,Places & Directions,左边,zuǒbian,left side; on the left,银行在路的左边。,The bank is on the left side of the road.
+603,23,Places & Directions,右边,yòubian,right side; on the right,厕所就在右边。,The restroom is just on the right.
+604,23,Places & Directions,里边,lǐbian,inside,教室里边有很多学生。,There are many students inside the classroom.
+605,23,Places & Directions,外边,wàibian,outside,外边正在下雨。,It is raining outside.
+606,23,Places & Directions,上边,shàngbian,above; on top,桌子上边有一本书。,There is a book on top of the table.
+607,23,Places & Directions,下边,xiàbian,below; underneath,猫在椅子下边。,The cat is under the chair.
+608,23,Places & Directions,离,lí,be away from; from (distance),我家离学校很近。,My home is close to school.
+609,23,Places & Directions,远,yuǎn,far,机场离这儿很远。,The airport is far from here.
+610,23,Places & Directions,近,jìn,near; close,超市离宿舍很近。,The supermarket is close to the dormitory.
+611,23,Places & Directions,地方,dìfang,place; location,这是一个安静的地方。,This is a quiet place.
+612,23,Places & Directions,足球场,zúqiúchǎng,football field; soccer field,学生们在足球场踢球。,Students are playing football on the field.
+613,23,Hobbies & Culture,足球,zúqiú,football; soccer,我常跟朋友踢足球。,I often play football with friends.
+614,23,Communication & Social,劳驾,láojià,excuse me; may I trouble you,劳驾，银行在哪儿？,"Excuse me, where is the bank?"
+615,23,Communication & Social,打听,dǎting,ask about; inquire,我想打听一下儿去车站的路。,I'd like to ask the way to the station.
+616,23,Places & Directions,博物馆,bówùguǎn,museum,星期天我们参观博物馆。,We'll visit the museum on Sunday.
+617,23,Grammar & Expressions,和平,hépíng,peace,我们希望世界和平。,We hope for world peace.
+618,23,Places & Directions,广场,guǎngchǎng,square; plaza,广场上有很多人。,There are many people in the square.
+619,23,Places & Directions,中间,zhōngjiān,middle; between,银行在学校和超市中间。,The bank is between the school and the supermarket.
+620,23,Places & Directions,从,cóng,from; since,我从广州来。,I come from Guangzhou.
+621,23,Places & Directions,到,dào,arrive; go to; until,我们明天到成都。,We arrive in Chengdu tomorrow.
+622,23,Numbers & Measure Words,米,mǐ,meter,再走两百米就到了。,Walk another two hundred meters to arrive.
+623,23,Time & Dates,一直,yìzhí,straight; continuously; all along,请一直往前走。,Please keep walking straight ahead.
+624,23,Places & Directions,往,wǎng,toward; in the direction of,到路口往右拐。,Turn right at the intersection.
+625,23,Places & Directions,红绿灯,hónglǜdēng,traffic light,红绿灯就在前边。,The traffic light is just ahead.
+626,23,Clothing & Colors,绿,lǜ,green,春天树叶变绿了。,Leaves turn green in spring.
+627,23,Daily Life & Objects,灯,dēng,lamp; light,请把灯打开。,Please turn on the light.
+628,23,Places & Directions,左,zuǒ,left,到门口往左走。,Go left at the entrance.
+629,23,Places & Directions,右,yòu,right,请往右看。,Please look to the right.
+630,23,Places & Directions,拐,guǎi,turn,在第二个路口左拐。,Turn left at the second intersection.
+631,23,Places & Directions,马路,mǎlù,road; street,过马路的时候要小心。,Be careful when crossing the road.
+632,23,Places & Directions,路,lù,road; way; route,你认识这条路吗？,Do you know this road?
+633,23,Numbers & Measure Words,座,zuò,"measure word for buildings, mountains, etc.",这里有一座大楼。,There is a large building here.
+634,23,Clothing & Colors,白色,báisè,white (color),我喜欢白色的手机。,I like white phones.
+635,23,Places & Directions,和平公园,Hépíng Gōngyuán,Peace Park,我们下午去和平公园。,We'll go to Peace Park this afternoon.
+636,23,Places & Directions,人民广场,Rénmín Guǎngchǎng,People's Square,我们在人民广场见吧。,Let's meet at People's Square.
+637,23,Places & Directions,车站,chēzhàn,station; bus stop,车站离这里不远。,The station is not far from here.
+638,23,Places & Directions,厕所,cèsuǒ,restroom; toilet,请问，厕所在哪儿？,"Excuse me, where is the restroom?"
+639,23,Places & Directions,电影院,diànyǐngyuàn,cinema; movie theater,电影院在超市旁边。,The cinema is next to the supermarket.
+640,23,Places & Directions,加油站,jiāyóuzhàn,gas station; petrol station,前边有一个加油站。,There is a gas station ahead.
+641,23,Places & Directions,城里,chéngli,in town; in the city,城里有很多商店。,There are many shops in the city.
+642,23,Time & Dates,已经,yǐjīng,already,我已经吃过饭了。,I have already eaten.
+643,23,Transport & Travel,迷路,mílù,get lost; lose one's way,我在广州迷路了。,I got lost in Guangzhou.
+644,23,Transport & Travel,公共汽车,gōnggòng qìchē,bus; public bus,我每天坐公共汽车上学。,I ride the bus to school every day.
+645,23,Transport & Travel,出租车,chūzūchē,taxi,我们打出租车去机场吧。,Let's take a taxi to the airport.
+646,23,Work & Professions,司机,sījī,driver,这位司机很友好。,This driver is very friendly.
+647,23,Shopping & Money,票,piào,ticket,我买了两张电影票。,I bought two movie tickets.
+648,23,Grammar & Expressions,算了吧,suànle ba,forget it; let it go,算了吧，我们下次再去。,Forget it; we'll go next time.
+649,23,Transport & Travel,步行,bùxíng,walk; go on foot,我每天步行去学校。,I walk to school every day.
